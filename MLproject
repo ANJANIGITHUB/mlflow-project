@@ -1,0 +1,6 @@
+name: simple_ml
+conda_env: conda.yaml
+
+entry_points:
+  main:
+    command: "python simple_ml.py"
